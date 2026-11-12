@@ -1,0 +1,40 @@
+internal/agent/agents.go
+  s_9002d2fe11f8d7::t_6dc791929918fb 1377
+internal/gui/assets/app.js
+  s_9002d2fe11f8d7::t_1a14ae84313005 362
+internal/gui/tests/library-deveco.test.cjs
+  s_9002d2fe11f8d7::t_3d6aa05d2336c9 79
+  s_9002d2fe11f8d7::t_bb0730b4b5eb12 83
+  s_9002d2fe11f8d7::t_62f226e375d166 17
+  s_9002d2fe11f8d7::t_e2e33cad7f4f36 76
+  s_9002d2fe11f8d7::t_714aa93cd2d356 21
+site/public/index.html
+  s_9002d2fe11f8d7::t_60f429c9934b51 503
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.8",
+  "base_commit_sha": "a78a822f8e0c7524a29f00f41375e9cfe2568537",
+  "prompts": {},
+  "humans": {
+    "h_79a5cf8f6898e1": {
+      "author": "OwenO <707191418@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_9002d2fe11f8d7": {
+      "agent_id": {
+        "tool": "deepseek-harness",
+        "id": "session-41777754-a167-4a76-8441-2410c5d88a0d",
+        "model": "volcengine/deepseek-v4.1-flash"
+      },
+      "human_author": "OwenO <707191418@qq.com>",
+      "custom_attributes": {
+        "stats_model_totals": "{\"volcengine/deepseek-v4.1-flash\":{\"additions\":8,\"deletions\":8}}",
+        "stats_total_additions": "8",
+        "stats_total_deletions": "8",
+        "stats_turn_models": "{\"t_1a14ae84313005\":\"volcengine/deepseek-v4.1-flash\",\"t_3d6aa05d2336c9\":\"volcengine/deepseek-v4.1-flash\",\"t_60f429c9934b51\":\"volcengine/deepseek-v4.1-flash\",\"t_62f226e375d166\":\"volcengine/deepseek-v4.1-flash\",\"t_6dc791929918fb\":\"volcengine/deepseek-v4.1-flash\",\"t_714aa93cd2d356\":\"volcengine/deepseek-v4.1-flash\",\"t_bb0730b4b5eb12\":\"volcengine/deepseek-v4.1-flash\",\"t_e2e33cad7f4f36\":\"volcengine/deepseek-v4.1-flash\"}"
+      }
+    }
+  }
+}
