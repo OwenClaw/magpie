@@ -1,0 +1,31 @@
+internal/agent/agents.go
+  s_8ea950d02f74a0::t_5b78b562ebeba1 1377
+site/public/index.html
+  s_8ea950d02f74a0::t_5b78b562ebeba1 503
+internal/gui/tests/library-deveco.test.cjs
+  s_8ea950d02f74a0::t_5b78b562ebeba1 17,21,76,79,83
+internal/gui/assets/app.js
+  s_8ea950d02f74a0::t_5b78b562ebeba1 362
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.8",
+  "base_commit_sha": "0af9bb9cea0074508e7e65c33ba2d1efcf373653",
+  "prompts": {},
+  "sessions": {
+    "s_8ea950d02f74a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cfbc-a485-7c32-ab1e-7b99d41ccbbb",
+        "model": "volcano-bytedance/volcengine/deepseek-v4.1-flash"
+      },
+      "human_author": null,
+      "custom_attributes": {
+        "stats_model_totals": "{\"volcano-bytedance/volcengine/deepseek-v4.1-flash\":{\"additions\":8,\"deletions\":174}}",
+        "stats_total_additions": "8",
+        "stats_total_deletions": "174",
+        "stats_turn_models": "{\"t_5b78b562ebeba1\":\"volcano-bytedance/volcengine/deepseek-v4.1-flash\"}"
+      }
+    }
+  }
+}
