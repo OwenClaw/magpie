@@ -1,0 +1,21 @@
+site/public/icons/deveco-color.svg
+  s_9002d2fe11f8d7::t_fe529af0372aad 1,3-31,34-83
+internal/gui/assets/icons/deveco-color.svg
+  s_9002d2fe11f8d7::t_249fb97089f857 1,3-31,34-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.8",
+  "base_commit_sha": "b81f810f58d5d302fd034361336438b00764881a",
+  "prompts": {},
+  "sessions": {
+    "s_9002d2fe11f8d7": {
+      "agent_id": {
+        "tool": "deepseek-harness",
+        "id": "session-41777754-a167-4a76-8441-2410c5d88a0d",
+        "model": "volcengine/deepseek-v4.1-flash"
+      },
+      "human_author": "OwenO <707191418@qq.com>"
+    }
+  }
+}
