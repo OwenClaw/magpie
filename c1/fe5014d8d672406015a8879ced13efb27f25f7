@@ -1,0 +1,18 @@
+internal/gui/assets/app.css
+  h_79a5cf8f6898e1 223
+internal/gui/assets/icons/deveco-color.svg
+  h_79a5cf8f6898e1 1
+site/public/icons/deveco-color.svg
+  h_79a5cf8f6898e1 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.12",
+  "base_commit_sha": "c1fe5014d8d672406015a8879ced13efb27f25f7",
+  "prompts": {},
+  "humans": {
+    "h_79a5cf8f6898e1": {
+      "author": "OwenO <707191418@qq.com>"
+    }
+  }
+}
